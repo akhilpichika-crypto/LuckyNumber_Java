@@ -4,6 +4,9 @@ public class Main {
         System.out.print("Enter a 4-digit number: ");
         Scanner s = new Scanner(System.in);
         int n = s.nextInt();
+        if (!(n>999 && n<10000)){
+            System.out.println(n + " is not a 4-digit number");
+        }
         int a = (n/1000) % 10;
         int b = (n/100) % 10;
         int c = (n/10) % 10;
